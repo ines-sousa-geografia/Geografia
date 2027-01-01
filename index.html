@@ -310,6 +310,35 @@
     .ano-header { padding: 28px 24px 22px; min-height: 120px; }
     .ano-title { font-size: 1.3rem; }
   }
+
+  /* ── FICHA ILUSTRADA + VÍDEO ── */
+  .ficha{background:#fffdf5;border:2px dashed #c9a84c;border-radius:16px;padding:16px;margin:14px 0;color:#1a1a2e}
+  .ficha-titulo{font-family:'Playfair Display',serif;font-size:1.15rem;text-align:center;margin-bottom:12px;color:#0d1b2a}
+  .ficha-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .ficha-box{border-radius:12px;padding:12px 14px;font-size:.88rem;line-height:1.5;border:2px solid}
+  .ficha-box h5{font-size:.85rem;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+  .ficha-box ul{margin-left:18px}
+  .fb-ideia{background:#fff8d6;border-color:#f2c94c}
+  .fb-conceitos{background:#e3f2fd;border-color:#64b5f6}
+  .fb-exemplos{background:#e8f5e9;border-color:#66bb6a}
+  .fb-atencao{background:#ffe9e6;border-color:#ef6f5e}
+  .fb-esquema{background:#f3e5f5;border-color:#ba68c8}
+  .fb-check{background:#e0f7fa;border-color:#4dd0e1}
+  .video-slot{margin:14px 0;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:9/16;max-width:320px}
+  .video-slot iframe,.video-slot video{width:100%;height:100%;border:0}
+  .video-titulo{font-size:.8rem;font-weight:700;color:var(--verde);margin-top:14px}
+
+  /* ── ESQUEMA SÍNTESE ── */
+  details.esquema{background:#f0f7f3;border:2px solid var(--verde-claro);border-radius:14px;margin:0 0 16px;padding:0}
+  details.esquema>summary{cursor:pointer;font-weight:700;color:var(--verde);padding:10px 14px;list-style:none;font-size:.9rem}
+  details.esquema>summary::-webkit-details-marker{display:none}
+  .esq-root{margin:4px 14px 14px;text-align:center}
+  .esq-raiz{display:inline-block;background:var(--verde);color:#fff;font-weight:700;padding:8px 16px;border-radius:999px;margin-bottom:10px;font-size:.95rem}
+  .esq-ramos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;text-align:left;border-top:3px solid var(--verde-claro);padding-top:12px}
+  .esq-ramo{background:#fff;border:2px solid var(--cor,#40916c);border-radius:12px;padding:8px 10px;font-size:.82rem}
+  .esq-ramo b.t{display:block;color:var(--cor,#2d6a4f);margin-bottom:4px;font-size:.84rem}
+  .esq-ramo ul{margin-left:16px;color:#333}
+  @media print{details.esquema{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -1100,6 +1129,7 @@
     <div class="topic-card" id="7-rios">
       <div class="topic-header" onclick="toggle(this)">Os Rios <span class="chevron">▼</span></div>
       <div class="topic-body open">
+<div class="ficha"><div class="ficha-titulo">Ficha-resumo · Os Rios</div><div class="ficha-grid"><div class="ficha-box fb-ideia"><h5>💡 Ideia-chave</h5><ul><li>Um rio nasce na <b>nascente</b>, corre pelo <b>leito</b> e termina na <b>foz</b></li><li>A água de toda a <b>bacia</b> converge para o rio principal</li></ul></div><div class="ficha-box fb-conceitos"><h5>✏️ Conceitos</h5><ul><li><b>Afluente</b>: rio que desagua noutro</li><li><b>Bacia hidrográfica</b>: área drenada pelo rio e afluentes</li><li><b>Caudal</b>: volume de água por segundo (m³/s)</li><li><b>Rede hidrográfica</b>: rio principal + afluentes</li></ul></div><div class="ficha-box fb-exemplos"><h5>🌍 Exemplos</h5><ul><li>Mundo: Nilo, Amazonas, Yangtzé</li><li>Portugal: Douro, Tejo, Guadiana (internacionais); Mondego, Vouga, Sado (nacionais)</li></ul></div><div class="ficha-box fb-atencao"><h5>⚠️ Atenção</h5><ul><li>Rios portugueses: caudal irregular (cheias no inverno, secas no verão)</li><li>Poluição e cheias exigem gestão da água</li></ul></div><div class="ficha-box fb-esquema"><h5>🔁 Esquema</h5><ul><li>Erosão (curso superior) → Transporte → Deposição (foz: estuário ou delta)</li></ul></div><div class="ficha-box fb-check"><h5>✅ Sei explicar?</h5><ul><li>Distingo nascente, leito e foz</li><li>Explico o que é uma bacia hidrográfica</li></ul></div></div></div>
         <div class="subtopic">
           <h4>O curso de um rio</h4>
           <ul>
@@ -1159,6 +1189,7 @@
     <div class="topic-card" id="7-litoral">
       <div class="topic-header" onclick="toggle(this)">O Litoral <span class="chevron">▼</span></div>
       <div class="topic-body open">
+<div class="ficha"><div class="ficha-titulo">Ficha-resumo · O Litoral</div><div class="ficha-grid"><div class="ficha-box fb-ideia"><h5>💡 Ideia-chave</h5><ul><li>O litoral é a zona de contacto terra-mar e muda sempre: <b>as ondas desgastam</b> num sítio e <b>acumulam</b> noutro</li></ul></div><div class="ficha-box fb-conceitos"><h5>✏️ Conceitos</h5><ul><li><b>Arriba</b>: costa alta e rochosa</li><li><b>Praia</b>: areia acumulada</li><li><b>Restinga</b> e <b>laguna</b></li><li><b>Tômbolo</b>: areia que liga ilha a terra</li><li><b>Plataforma continental</b>: até ~200 m</li></ul></div><div class="ficha-box fb-exemplos"><h5>🌍 Exemplos em Portugal</h5><ul><li>Tômbolo de Peniche</li><li>Ria de Aveiro e Ria Formosa (lagunas)</li><li>Arribas do Algarve</li></ul></div><div class="ficha-box fb-atencao"><h5>⚠️ Atenção</h5><ul><li>Erosão costeira agravada por barragens, extração de areias e construção</li><li>Subida do nível do mar</li></ul></div><div class="ficha-box fb-esquema"><h5>🔁 Esquema</h5><ul><li>Erosão → arribas, grutas, plataforma de abrasão</li><li>Acumulação → praias, dunas, restingas, tômbolos</li></ul></div><div class="ficha-box fb-check"><h5>✅ Sei explicar?</h5><ul><li>Dou 3 formas de erosão e 3 de acumulação</li><li>Explico porque as praias recuam</li></ul></div></div></div>
         <div class="subtopic">
           <h4>O que é o litoral</h4>
           <ul>
@@ -7343,6 +7374,66 @@
   window.addEventListener('scroll', updateNav, { passive: true });
 
   // smooth scroll — use native anchor navigation, CSS handles smooth scroll
+
+  // ── Vídeos curtos por tópico ──
+  // Para adicionar um vídeo: VIDEOS['id-do-topico'] = { titulo: 'Título', url: 'https://...' };
+  // url: link de embed (YouTube /embed/..., Instagram /reel/.../embed) ou ficheiro .mp4
+  const VIDEOS = {
+    // '7-rios': { titulo: 'Os rios em 1 minuto', url: 'https://www.youtube.com/embed/XXXX' },
+  };
+  Object.entries(VIDEOS).forEach(([id, v]) => {
+    const card = document.getElementById(id);
+    if (!card) return;
+    const body = card.querySelector('.topic-body');
+    const wrap = document.createElement('div');
+    const isFile = /\.(mp4|webm)$/i.test(v.url);
+    wrap.innerHTML = '<div class="video-titulo">▶ ' + v.titulo + '</div><div class="video-slot">' +
+      (isFile ? '<video controls src="' + v.url + '"></video>' : '<iframe src="' + v.url + '" allowfullscreen loading="lazy"></iframe>') + '</div>';
+    body.insertBefore(wrap, body.firstChild);
+  });
+
+  // ── Esquema síntese automático por tópico ──
+  (function(){
+    const cores=['#2d6a4f','#457b9d','#e07b39','#8e44ad','#c0392b','#16a085','#b7950b'];
+    const clean=t=>t.replace(/\s+/g,' ').replace(/[▼▾]/g,'').trim();
+    document.querySelectorAll('.topic-card').forEach(card=>{
+      const head=card.querySelector('.topic-header'), body=card.querySelector('.topic-body');
+      if(!head||!body) return;
+      const branches=[]; let cur=null;
+      const startBranch=t=>{cur={t:clean(t),leaves:[]};branches.push(cur);};
+      body.querySelectorAll('.subtopic-title,h3,h4,h5,table,ul,p').forEach(el=>{
+        if(el.closest('.ficha')||el.closest('details.esquema')) return;
+        if(/^H[345]$/.test(el.tagName)||el.classList.contains('subtopic-title')){ startBranch(el.textContent); return; }
+        if((el.tagName==='UL'||el.tagName==='OL')&&el.parentElement.closest('ul,ol')) return;
+        if(el.tagName==='P'&&el.closest('table,li')) return;
+        if(!cur) startBranch('Ideias principais');
+        const add=t=>{t=clean(t);if(t.length>2&&!cur.leaves.includes(t)&&cur.leaves.length<14) cur.leaves.push(t.length>40?t.slice(0,38).replace(/[\s,;(]+\S*$/,'')+'…':t);};
+        const label=li=>{
+          const s=li.querySelector(':scope > strong, :scope > b, :scope > em');
+          if(s&&clean(s.textContent).length>2) return s.textContent;
+          return clean(li.childNodes.length?Array.from(li.childNodes).filter(n=>n.nodeName!=='UL'&&n.nodeName!=='OL').map(n=>n.textContent).join(''):'').split(/\s[—–-]\s|:|\(/)[0];
+        };
+        if(el.tagName==='UL'||el.tagName==='OL') el.querySelectorAll(':scope > li').forEach(li=>add(label(li)));
+        else if(el.tagName==='TABLE') el.querySelectorAll('tr').forEach(tr=>{const c=tr.querySelector('td');if(c&&!tr.querySelector('th')) add(label(c));});
+        else el.querySelectorAll('strong,b').forEach(s=>{const t=clean(s.textContent);if(t.length<=38) add(t);});
+      });
+      const ramos=branches.filter(b=>b.leaves.length||b.t!=='Ideias principais');
+      if(ramos.length<1) return;
+      const det=document.createElement('details'); det.className='esquema';
+      const sum=document.createElement('summary'); sum.textContent='🗺️ Esquema síntese'; det.appendChild(sum);
+      const root=document.createElement('div'); root.className='esq-root';
+      const r=document.createElement('div'); r.className='esq-raiz'; r.textContent=clean(head.textContent); root.appendChild(r);
+      const grid=document.createElement('div'); grid.className='esq-ramos';
+      ramos.slice(0,14).forEach((b,i)=>{
+        const d=document.createElement('div'); d.className='esq-ramo'; d.style.setProperty('--cor',cores[i%cores.length]);
+        const t=document.createElement('b'); t.className='t'; t.textContent=b.t; d.appendChild(t);
+        if(b.leaves.length){const u=document.createElement('ul'); b.leaves.forEach(l=>{const li=document.createElement('li'); li.textContent=l; u.appendChild(li);}); d.appendChild(u);}
+        grid.appendChild(d);
+      });
+      root.appendChild(grid); det.appendChild(root);
+      body.insertBefore(det, body.firstChild);
+    });
+  })();
 </script>
 </body>
 </html>
